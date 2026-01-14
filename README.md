@@ -20,7 +20,7 @@ Controllare i container con:
 
 docker-compose ps
 
-Lo status del db deve essere hHalty
+Lo status del db deve essere Healty
 
 Servizi:
 web: applicazione web, dipende dal db
